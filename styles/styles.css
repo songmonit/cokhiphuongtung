@@ -1,0 +1,13 @@
+/* app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-red: #d32f2f;
+  --primary-blue: #0d2c54;
+}
+
+body {
+  @apply text-slate-700;
+}
